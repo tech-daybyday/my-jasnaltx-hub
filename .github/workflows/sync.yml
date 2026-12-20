@@ -1,8 +1,8 @@
 name: 自动更新 Jasna-LTX 数据
 on:
   schedule:
-    # 半小时一次：兼顾及时性和对 JavDB 的请求压力
-    - cron: '*/30 * * * *'
+    # 每 6 小时一次（UTC 0/6/12/18 点，即北京时间 8/14/20/次日 2 点）
+    - cron: '0 */6 * * *'
   workflow_dispatch: {}
 
 permissions:
